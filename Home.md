@@ -13,7 +13,9 @@ A user opens the webpage and is created with buttons that they can use to select
 
 ## Views
 - Index/Home
+  - [[https://github.com/aliang6/GitSearch/blob/master/img/landing-page.jpg|alt=landing-page]]
 - Result
+  - [[https://github.com/aliang6/GitSearch/blob/master/img/results-page.jpg|alt=results-page]]
 
 ## Routes
 - Index/Home
