@@ -21,8 +21,8 @@ A user opens the webpage and is created with buttons that they can use to select
 - Index/Home
   - GET <span></span>www.gitsearch.com/
 - Result
-  - GET <span></span>www.gitsearch.com/results?
-  - POST <span></span>www.gitsearch.com/results?
+  - GET <span></span>www.gitsearch.com/result
+  - POST <span></span>www.gitsearch.com/results
 
 ## Features
 - Search Bar for Keywords to Search
